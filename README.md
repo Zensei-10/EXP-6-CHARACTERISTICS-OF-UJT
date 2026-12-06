@@ -34,9 +34,11 @@ VP = VD + ηVBB
 Therefore, η = (VP − VD) / VBB
 Find the value of VP from the graph and calculate η. Similarly, determine the intrinsic stand-off ratio for all values of VBB.
 9. OBSERVATION
+<img width="1535" height="862" alt="cd5" src="https://github.com/user-attachments/assets/eba6c33f-ce03-410e-b448-cf03d326ae50" />
 
 Simulation Results:
 
+<img width="1532" height="862" alt="sr5" src="https://github.com/user-attachments/assets/a407bbdb-92b5-4f37-a59e-e88c029e68e2" />
 
 
 
